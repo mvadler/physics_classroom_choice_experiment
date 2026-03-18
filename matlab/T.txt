@@ -1,0 +1,85 @@
+LastName_FirstName,Username,EmplID,Role,Section,Midterm1,user_id,study_id,preTestScore,consented,condition,Assignment1_answers,Assignment2_answers,Assignment3_answers,Assignment4_answers,Assignment5_answers
+Jonathan Johnson,jjohnso34@citymail.cuny.edu,16002147,Learner,BC4,7,239,1613,5,1,1,5,5,6,8,NaN
+Claudia Hristea,christe000@citymail.cuny.edu,16130171,Learner,BC4,NaN,129,1613,1,1,1,NaN,NaN,NaN,NaN,NaN
+Chelsea Binns,cbinns001@citymail.cuny.edu,23368827,Learner,BC2,7,150,1613,4,1,1,3,6,3,5,NaN
+Jenelle Hernaez,jhernae000@citymail.cuny.edu,23690800,Learner,BC2,NaN,NaN,NaN,0,NaN,1,5,NaN,NaN,NaN,NaN
+Ya'el Montano,ymontan000@citymail.cuny.edu,23826076,Learner,BC,8,NaN,NaN,0,1,0,NaN,NaN,NaN,NaN,NaN
+Arnold Ortega Cruz,aortega011@citymail.cuny.edu,23855324,Learner,BC3,NaN,NaN,NaN,0,1,0,7,7,NaN,NaN,NaN
+Mosammat Begam,mbegum007@citymail.cuny.edu,23940575,Learner,BC2,7,174,1613,3,1,1,4,6,2,5,NaN
+Marielys Espinal Vasquez,mespina009@citymail.cuny.edu,23955236,Learner,BC2,7,210,1613,6,1,1,5,9,5,7,NaN
+Eliane Faye Sansolis,esansol000@citymail.cuny.edu,23970721,Learner,BC4,6,116,1613,9,0,1,6,10,6,NaN,NaN
+Taheera Barak,taheerabarak@gmail.com,23980300,Learner,BC,10,77,1613,4,1,0,NaN,NaN,NaN,NaN,NaN
+Theodore Green,tgreen005@citymail.cuny.edu,24005904,Learner,BC3,6,155,1613,4,0,0,NaN,5,NaN,NaN,NaN
+Anjura Rahman,arahman043@citymail.cuny.edu,24108835,Learner,BC2,9,247,1613,2,1,1,3,8,6,8,NaN
+Mariam Ceesay,mceesay001@citymail.cuny.edu,24128457,Learner,BC,8,216,1613,3,0,0,4,8,5,4,NaN
+Nicholas Guardino,anickguardino@gmail.com,24131029,Learner,BC4,10,159,1613,7,0,1,4,7,7,4,NaN
+Melanie Garcia,mgarcia056@citymail.cuny.edu,24134094,Learner,BC3,9,223,1613,3,1,0,NaN,NaN,NaN,NaN,NaN
+Zarmal Khan,zkhan008@citymail.cuny.edu,24140068,Learner,BC3,1,224,1613,5,NaN,0,4,3,8,2,NaN
+Ruby Mendez,rmendez001@citymail.cuny.edu,24142397,Learner,BC3,8,NaN,NaN,0,0,0,4,3,NaN,NaN,NaN
+Nashley Gaspar,nashleygaspar@gmail.com,24146742,Learner,BC4,NaN,NaN,NaN,0,NaN,1,NaN,NaN,NaN,NaN,NaN
+Alexandra Marte,amarte007@citymail.cuny.edu,24148172,Learner,BC2,8,NaN,NaN,0,1,1,6,7,5,2,NaN
+Huiling Mei,hmei000@citymail.cuny.edu,24150576,Learner,BC2,10,154,1613,13,1,1,5,NaN,9,NaN,NaN
+Abigail Altamirano,altamiranoabigail75@gmail.com,24155306,Learner,BC3,10,114,1613,3,1,0,4,7,NaN,NaN,NaN
+Alisa Fontanez,afontan001@citymail.cuny.edu,24188706,Learner,BC2,9,119,1613,2,1,1,4,9,6,6,NaN
+Paul Manliguez,pmanlig000@citymail.cuny.edu,24193062,Learner,BC4,3,242,1613,1,1,1,8,9,8,NaN,NaN
+Sazeda Rahman,srahman052@citymail.cuny.edu,24195988,Learner,BC4,6,NaN,NaN,0,0,1,NaN,NaN,NaN,NaN,NaN
+Hernan Cortes,hernan.cortes001@stu.bmcc.cuny.edu,24212150,Learner,BC4,NaN,NaN,NaN,0,NaN,1,NaN,NaN,NaN,NaN,NaN
+Karla Cortes Reyes,kcortes001@citymail.cuny.edu,24214045,Learner,BC3,8,80,1613,4,1,0,6,5,5,5,NaN
+Sachell Lopez,slopez022@citymail.cuny.edu,24225537,Learner,BC2,4,131,1613,1,1,1,9,NaN,7,7,NaN
+Sidratul Muntaha,smuntah001@citymail.cuny.edu,24233475,Learner,BC,10,127,1613,3,1,0,NaN,7,4,1,5
+Majeda Nurani,mnurani000@citymail.cuny.edu,24234632,Learner,BC,8,33,1613,4,1,0,4,10,9,9,NaN
+Jennifer Meza,jmeza003@citymail.cuny.edu,24247302,Learner,BC,3,160,1613,1,1,0,6,6,NaN,NaN,NaN
+Farees Rashidov,frashid001@citymail.cuny.edu,24247760,Learner,BC3,8,219,1613,4,0,0,5,NaN,NaN,NaN,NaN
+Yongze Wei,ywei002@citymail.cuny.edu,24247822,Learner,BC2,9,34,1613,2,0,1,5,6,6,5,NaN
+Emelyn Flores,floresemelyn15@gmail.com,24248016,Learner,BC3,8,123,1613,2,1,0,6,7,NaN,NaN,NaN
+Andrea Chaname,achanam000@citymail.cuny.edu,24250673,Learner,BC4,8,126,1613,3,1,1,3,6,NaN,3,NaN
+David Villa,dvilla001@citymail.cuny.edu,24256747,Learner,BC4,8,67,1613,1,1,1,10,NaN,NaN,NaN,NaN
+Raquel Cuautle,rcuautl000@citymail.cuny.edu,24273305,Learner,BC4,5,147,1613,2,1,1,3,6,3,3,NaN
+Morgan Guidry,mguidry000@citymail.cuny.edu,24292377,Learner,BC2,12,286,1613,6,1,1,8,7,NaN,NaN,NaN
+Karina Rosas Luna,krosasl000@citymail.cuny.edu,24297446,Learner,BC3,10,122,1613,5,1,0,6,7,NaN,NaN,NaN
+Sahema Sarika,ssarika000@citymail.cuny.edu,24298460,Learner,BC3,6,NaN,NaN,0,1,0,9,10,NaN,NaN,NaN
+Juan Mejia,mejij25@gmail.com,24300917,Learner,BC3,4,110,1613,2,1,0,NaN,7,NaN,NaN,NaN
+Summayah Chowdhury,schowdh071@citymail.cuny.edu,24302067,Learner,BC3,10,NaN,NaN,0,1,0,NaN,7,NaN,NaN,7
+Sarah Shameen,shameensarah@gmail.com,24317650,Learner,BC3,6,164,1613,5,1,0,7,NaN,4,NaN,NaN
+Melany Paguay,mpaguay000@citymail.cuny.edu,24321837,Learner,BC3,7,76,1613,3,1,0,6,6,5,2,NaN
+Alejandro Mendez,amendez014@citymail.cuny.edu,24322953,Learner,BC2,NaN,266,1613,3,1,1,6,NaN,4,NaN,NaN
+Miehema Mishi,mmishi000@citymail.cuny.edu,24324622,Learner,BC2,7,173,1613,4,1,1,6,2,4,NaN,NaN
+Antara Kashem,akashem004@citymail.cuny.edu,24326020,Learner,BC,5,56,1613,4,1,0,5,10,9,9,NaN
+Gael Garcia Molina,ggarcia028@citymail.cuny.edu,24326072,Learner,BC,7,156,1613,4,1,0,NaN,6,4,4,NaN
+Zitlali Cervantes,zcervan000@citymail.cuny.edu,24327252,Learner,BC3,7,196,1613,2,1,0,5,7,4,8,NaN
+Shuchismita Saha,ssaha017@citymail.cuny.edu,24339299,Learner,BC4,11,95,1613,4,1,1,4,6,4,5,NaN
+Heather Naranjo Tacuri,hnaranj000@citymail.cuny.edu,24346999,Learner,BC,8,215,1613,3,1,0,4,7,5,5,NaN
+Johan Melecio,jmeleci000@citymail.cuny.edu,24351891,Learner,BC2,11,74,1613,1,1,1,6,7,5,7,NaN
+Dinuli Nadesan,dnadesa000@citymail.cuny.edu,24362343,Learner,BC4,5,271,1613,5,1,1,7,5,7,5,NaN
+Oumou Compaore,ocompao000@citymail.cuny.edu,24369525,Learner,BC2,8,246,1613,2,1,1,6,6,4,4,NaN
+Mir Farjana,mir.farjana22@stu.bmcc.cuny.edu,24379122,Learner,BC2,0,86,1613,2,1,1,2,4,4,NaN,NaN
+Assata Bakayoko,bakayokoassata00@gmail.com,24390655,Learner,BC4,7,NaN,NaN,0,1,1,NaN,NaN,NaN,NaN,NaN
+Linda Guzman,lguzman015@citymail.cuny.edu,24404052,Learner,BC3,7,139,1613,1,1,0,NaN,10,4,8,NaN
+Randy Martinez,rmartin028@citymail.cuny.edu,24409389,Learner,BC,5,97,1613,2,1,0,NaN,7,5,6,NaN
+Rewan Elkhadragy,relkhad000@citymail.cuny.edu,24411329,Learner,BC,4,253,1613,12,1,0,8,10,9,8,NaN
+Ameena Mohamed,amohame013@citymail.cuny.edu,24418096,Learner,BC2,9,135,1613,3,1,1,7,9,9,8,NaN
+Maritza Estrada,mestrad003@citymail.cuny.edu,24426512,Learner,BC4,5,22,1613,3,1,1,4,7,6,NaN,NaN
+Junhe Wang,jwang026@citymail.cuny.edu,24427286,Learner,BC2,11,211,1613,6,1,1,NaN,NaN,NaN,NaN,NaN
+Elisa Ambrosi,eambros000@citymail.cuny.edu,24427449,Learner,BC4,10,87,1613,2,1,1,4,8,5,6,NaN
+Zeinab Bah,zbah000@citymail.cuny.edu,24431971,Learner,BC4,1,205,1613,8,1,1,8,10,10,9,NaN
+Deo Afovi,dafovi000@citymail.cuny.edu,24435709,Learner,BC,NaN,NaN,NaN,0,NaN,0,NaN,2,NaN,NaN,NaN
+Zunaed Hassan,zhassan003@citymail.cuny.edu,24437676,Learner,BC,4,133,1613,3,1,0,7,4,7,NaN,NaN
+Angie Fermin,afermin002@citymail.cuny.edu,24439756,Learner,BC,8,197,1613,2,1,0,4,8,9,6,NaN
+Kevin Lin,kevi.kl.lin@gmail.com,24448438,Learner,BC4,4,59,1613,5,1,1,9,9,NaN,NaN,NaN
+Isaury Nunez Rodriguez,inunezr000@citymail.cuny.edu,24449684,Learner,BC4,NaN,NaN,NaN,0,NaN,1,NaN,NaN,NaN,NaN,NaN
+Liliana Seeley,lilianalinda.seeley@gmail.com,24450564,Learner,BC4,12,233,1613,6,1,1,6,7,9,7,NaN
+Karena Ragoonanan,kragoon000@citymail.cuny.edu,24452883,Learner,BC2,2,98,1613,12,1,1,NaN,NaN,NaN,NaN,NaN
+Monon Haidar,mhaidar001@citymail.cuny.edu,24462550,Learner,BC,11,287,1613,2,1,0,5,6,8,7,NaN
+Dorianne Cham,doriannecham202@gmail.com,24471415,Learner,BC2,2,NaN,NaN,0,1,1,9,10,9,1,NaN
+Justin Simpson,jsimpso002@citymail.cuny.edu,24476189,Learner,BC4,11,118,1613,5,1,1,6,8,7,8,NaN
+Anika Rahman,anikar1229@gmail.com,24483419,Learner,BC3,8,152,1613,8,1,0,4,6,4,5,NaN
+Sharika Mahmud,sharika.mahmud@mail.citytech.cuny.edu,24495104,Learner,BC4,3,NaN,NaN,0,NaN,1,NaN,NaN,NaN,NaN,NaN
+Kelvin Afram,kafram000@citymail.cuny.edu,24532314,Learner,BC2,8,61,1613,2,1,1,NaN,7,7,6,NaN
+Peter Menzi,pmenzi000@citymail.cuny.edu,24533669,Learner,BC,10,153,1613,3,1,0,1,3,3,3,NaN
+Keyla Macas,kmacas001@citymail.cuny.edu,24571094,Learner,BC,11,NaN,NaN,0,1,0,NaN,7,NaN,NaN,NaN
+Rhian Lafargue,rlafarg000@citymail.cuny.edu,24582811,Learner,BC2,7,71,1613,9,1,1,7,10,10,9,NaN
+Hassan Rahman,hrahman005@citymail.cuny.edu,24596537,Learner,BC2,4,NaN,NaN,0,NaN,1,NaN,NaN,NaN,NaN,NaN
+Otto Held,ottobdot@gmail.com,24622868,Learner,BC3,6,272,1613,5,1,0,NaN,NaN,NaN,NaN,NaN
+Cristopher Yantalema,cristopher.yantalema@mail.citytech.cuny.edu,24684404,Learner,BC4,3,166,1613,3,NaN,1,NaN,NaN,NaN,NaN,NaN
+Andrei Umali,aumali000@citymail.cuny.edu,24749644,Learner,BC4,3,179,1613,9,1,1,5,NaN,NaN,NaN,NaN
+Holly Doig,hollyjdoig@gmail.com,24778500,Learner,BC3,6,73,1613,3,1,0,4,6,9,7,NaN

@@ -1,0 +1,37 @@
+function T_master_data = filter_participants(resultsDir, studyIDs)
+
+
+
+for s = 1:length(studyIDs)
+    studyFolder = fullfile(resultsDir, studyIDs{s});
+    
+    if ~exist(studyFolder, 'dir')
+        warning('Folder for study %s not found. Skipping.', studyIDs{s});
+        continue;
+    end
+        
+    csvFile = fullfile(studyFolder, 'demographics.csv');
+
+    T = readtable(csvFile);
+
+    if ~exist(csvFile, 'file')
+        warning('Demographics file %s not found. Skipping.', csvFile);
+        continue;
+    end
+    
+    T_master_data = readtable(rosterFile);
+
+    for v = 1:width(T_master_data)
+        if iscell(T_master_data.(v)) && all(cellfun(@(x) ischar(x) || isstring(x), T_master_data.(v)))
+            % Convert to string array
+            T_master_data.(v) = string(T_master_data.(v));
+        end
+    end
+
+    T.unique_code = str2double(strcat(string(T.user_id), string(T.study_id)));    
+
+
+end
+
+
+end

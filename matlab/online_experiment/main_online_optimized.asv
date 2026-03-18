@@ -1,0 +1,133 @@
+%% run_each_participant_separately.m
+clc
+clear all;
+close all;
+addpath('./')
+
+% PARAMETERS (same as your script)
+resultsDir = '../../data/results/';
+studyIDs = {'1584','1587','1590', '1592','1593','1594'};
+conditions = {'control','control','control','intervention','intervention','intervention'}; 
+videos = [1,2,3,1,2, 3];
+load('./canonicalLandmarks.mat');
+X_can = canonicalLandmarks(:,[1,2]);
+
+% load your master table (assumes it exists and is valid)
+data = load(fullfile(resultsDir, 'T_master_data.mat'));
+T_master_data = data.T_master_data;
+
+% Create participant output folder
+participantDir = fullfile(resultsDir, 'participants');
+if ~exist(participantDir, 'dir')
+    mkdir(participantDir);
+end
+
+% Video durations table
+T_video_duration = readtable(fullfile(resultsDir,'../selfreport', 'OnlineVideos.xlsx'));
+
+% Choose chunk size for safety (not required here since saving per participant)
+% chunkSize = 1; % we're doing 1 participant at a time (per-file saving)
+
+% Which participants to run? (1..N)
+N = height(T_master_data);
+
+fprintf('Found %d participants in T_master_data. Saving per-participant files to:\n%s\n', N, participantDir);
+
+% loop participants
+for s = 1:N
+    % meta
+    studyID = T_master_data.study_id(s);
+    userID  = T_master_data.user_id(s);
+    outName = sprintf('participant_%s_%s.mat', num2str(studyID), num2str(userID));
+    outPath = fullfile(participantDir, outName);
+
+    % skip if already processed
+    if exist(outPath, 'file')
+        fprintf('(%d/%d) Skipping user %s (already processed)\n', s, N, num2str(userID));
+        continue;
+    end
+
+    fprintf('(%d/%d) Processing user %s (study %s) ...\n', s, N, num2str(userID), num2str(studyID));
+    try
+        studyFolderPath = fullfile(resultsDir, num2str(studyID));
+        % Basic checks
+        if ~exist(studyFolderPath, 'dir')
+            warning('Study folder missing: %s. Skipping.', studyFolderPath);
+            save(outPath, 'studyID', 'userID', 'errorFlag', 'errorMessage', '-v7.3');
+            continue;
+        end
+
+        % load small CSVs
+        T_video_events = readtable(fullfile(studyFolderPath, 'video_events.csv'));
+        T_data_points  = readtable(fullfile(studyFolderPath, 'data_points.csv'));
+
+        % landmark JSON path
+        landmarkFile = fullfile(studyFolderPath, 'face_landmark', ...
+            sprintf('%s_%s_face_landmark_uncompressed.json', num2str(studyID), num2str(userID)));
+
+        % Load landmarks & blendshapes for this single participant
+        [T_landmarks, T_blendshapes_all] = loadMediapipeFaceData( ...
+            landmarkFile, ...
+            T_video_events(T_video_events.user_id == userID, :), ...
+            T_data_points(T_data_points.user_id == userID, :) ...
+        );
+
+        % indices for affine
+        idx_include = 1 + [10,  338, 297, 332, 284, 251, 389, 356, 454, 323, 361, 288,...
+                           58,  132, 93,  234, 127, 162, 21,  54,  103, 67,  109 , 68,...
+                           104, 69,197,195,5, 108, 151,299,333,298,301,71,4,337];
+
+        % videoDuration (scalar) for this participant's study
+        videoDuration = T_video_duration.duration(T_video_duration.study == studyID);
+
+        % Resample and transform -- keep only necessary outputs
+        T_landmarks_video = resample(videoDuration, T_landmarks.main, 100);
+        T_landmarks_dotsStart = resampleDots(videoDuration, T_landmarks.beginningDots, 100);
+        T_landmarks_dotsEnd = resampleDots(videoDuration, T_landmarks.endDots, 100);
+        
+        remove T_landmarks
+
+        T_landmarks_transformed_main = applyAffine(T_landmarks_video, X_can, idx_include);
+        T_landmarks_transformed_beginningDots = applyAffine(T_landmarks_dotsStart, X_can, idx_include);
+        T_landmarks_transformed_endDots = applyAffine(T_landmarks_dotsEnd, X_can, idx_include);
+
+        % % Minimal struct to save for this participant
+        % landmarks = struct();
+        % landmarks.video = T_landmarks_video;
+        % landmarks.beginningDots = T_landmarks_dotsStart;
+        % landmarks.endDots = T_landmarks_dotsEnd;
+
+        transformed = struct();
+        transformed.video = T_landmarks_transformed_main;
+        transformed.beginningDots = T_landmarks_transformed_beginningDots;
+        transformed.endDots = T_landmarks_transformed_endDots;
+        transformed.blendshapes = T_blendshapes_all;
+
+
+
+        % Save per-participant (single file). Use -v7.3 for large arrays
+        save(outPath, 'meta', 'landmarks', 'transformed', 'T_blendshapes_all', '-v7.3');
+
+        % clear large variables immediately
+        clear T_landmarks T_blendshapes_all T_landmarks_video T_landmarks_dotsStart T_landmarks_dotsEnd ...
+              T_landmarks_transformed_main T_landmarks_transformed_beginningDots T_landmarks_transformed_endDots
+
+        fprintf('Saved participant file: %s\n', outPath);
+
+    catch ME
+        % On error, save an error marker file so you can resume without re-running
+        warning('Error processing user %s (study %s): %s', num2str(userID), num2str(studyID), ME.message);
+        errorFlag = true;
+        errorMessage = ME.message;
+        save(outPath, 'studyID', 'userID', 'errorFlag', 'errorMessage', '-v7.3');
+        % ensure large variables cleared
+        clearvars -except resultsDir participantDir T_master_data T_video_duration X_can s N;
+    end
+
+    % quick memory cleanup (don't call pack repeatedly on network drives)
+    clearvars -except resultsDir participantDir T_master_data T_video_duration X_can s N;
+    pause(0.05); % tiny pause to let OS reclaim memory
+end
+
+fprintf('\nAll participants loop finished. Per-participant files are in:\n%s\n', participantDir);
+fprintf('To combine all participants later, run a separate merge script that loads each file.\n');

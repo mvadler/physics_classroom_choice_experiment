@@ -1,0 +1,41 @@
+function blendshapes = load_blendshape_matrices(T_master_data, resultsDir, T_video_duration, targetFs)
+%LOAD_BLENDSHAPE_MATRICES
+%   Reads and resamples blendshape data for each participant.
+%   Returns a cell array where each cell contains a matrix
+%   [timepoints × blendshape_features].
+
+    % Preallocate output cell array
+    blendshapes = nan(size(T_master_data,1), size(blendshapes,2));
+
+    for s = 1:size(T_master_data,1)
+        studyID = T_master_data.study_id(s);
+        userID  = T_master_data.user_id(s);
+
+        outName = sprintf('participant_%s_%s.mat', ...
+                          num2str(studyID), num2str(userID));
+        outPath = fullfile(resultsDir, 'Blendshapes', outName);
+
+        % Find the video duration for this study
+        videoDuration = T_video_duration.duration( ...
+                            T_video_duration.study == studyID);
+
+        % Load blendshape file
+        load(outPath, 'transformed', 'T_blendshapes_all');
+
+        try
+            % Resample blendshapes
+            blendshape_interp = blendshape_resample( ...
+                videoDuration, ...
+                T_blendshapes_all.main.data, ...
+                targetFs );
+
+            % Store matrix
+            blendshapes{s} = blendshape_interp;
+
+        catch
+            % Store numeric zero if failed
+            blendshapes{s} = 0;
+        end
+    end
+
+end
